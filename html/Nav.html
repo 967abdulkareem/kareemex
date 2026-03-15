@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+</head>
+<style>
+    @font-face {
+        font-family: "Poppins";
+        src: url(../fonts/Poppins-Regular.ttf) format("truetype");
+    }
+    
+    * {
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+        color: rgb(255, 255, 255);
+        font-weight: bold;
+        font-family: Poppins;
+        text-decoration: none;
+        list-style: none;
+        user-select: none;
+    }
+    
+    header {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        padding: 7px 2%;
+        background-color: #245027;
+        position: relative;
+    }
+    
+    li {
+        display: inline-block;
+        cursor: pointer;
+    }
+    
+    header>ul>li {
+        padding: 5px 20px;
+        margin: 0 30px;
+        border-radius: 15px;
+        font-size: 18px;
+        font-weight: bold;
+    }
+    
+    a {
+        padding: 5px 20px;
+        border-radius: 15px;
+        transition: all ease 0.1s;
+    }
+    /* a:hover {
+        background-color: #133515;
+        color: #f2edc0;
+    } */
+    
+    h1 {
+        margin-right: auto;
+    }
+    
+    body {
+        height: 100vh;
+    }
+    
+    .drop-down-btn {
+        position: relative;
+        padding: 5px 20px;
+        border-radius: 15px;
+        transition: all ease 0.1s;
+    }
+    
+    .drop-down-btn:hover {
+        background-color: #133515;
+        color: #f2edc0;
+    }
+    
+    .drop-down-menu {
+        position: absolute;
+        left: 0;
+        top: 65px;
+        background-color: #555;
+        border-radius: 10px;
+        padding: 10px 5px;
+        width: 250px;
+        border: 1px solid rgb(32, 32, 32);
+        outline: 1px solid rgb(0, 0, 0);
+        display: none;
+    }
+    
+    .drop-down-menu li {
+        height: 50px;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 15px;
+        transition: all ease 0.1s;
+    }
+    
+    #heading:hover {
+        background-color: #133515;
+        color: #f2edc0;
+    }
+    
+    .drop-down-menu li:hover {
+        background-color: #2e2e2e;
+    }
+    
+    .drop-down-menu li:not(:last-child) {
+        border-bottom: 2px solid rgb(255, 255, 255);
+        border-radius: 0;
+    }
+    
+    .active {
+        display: block;
+    }
+    
+    .active2 {
+        background-color: #133515;
+        color: #f2edc0;
+    }
+    
+    .logo {
+        margin-right: auto;
+        width: 80px;
+    }
+</style>
+
+<body>
+    <header>
+        <img src="../Logo.png" class="logo">
+        <ul class="navigation">
+            <li><a href="../html/index.html" id="heading">Home</a></li>
+            <li class="drop-down-btn">
+                Projects
+                <ul class="drop-down-menu">
+                    <li><a href="../html/Overview( Projects ).html">Overview</a></li>
+                    <li><a href="../html/AI.html">AI</a></li>
+                    <li><a href="../html/Bumblebee.html">Bumblebee</a></li>
+                    <li><a href="../html/C++.html">C++</a></li>
+                    <li><a href="../html/Function-Generator.html">Function-Generator</a></li>
+                    <li><a href="../html/IoT.html">IoT</a></li>
+                    <li><a href="../html/Solidwork.html">Solidwork</a></li>
+                </ul>
+            </li>
+            <li class="drop-down-btn">
+                Social Services
+                <ul class="drop-down-menu">
+                    <li><a href="../html/Overview( Social ).html">Overview</a></li>
+                    <li><a href="../html/Artup.html">Art Up</a></li>
+                    <li><a href="../html/IMD.html">IMD</a></li>
+                    <li><a href="../html/Karak.html">Karak</a></li>
+                </ul>
+            </li>
+            <li><a href="../html/Business.html" id="heading">Business</a></li>
+            <li><a href="../html/About Me.html" id="heading">About Me</a></li>
+        </ul>
+    </header>
+</body>
+
+<script src="../script.js"></script>
+
+</html>
